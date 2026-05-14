@@ -1,0 +1,8 @@
+{
+  "name": "Retail Sales Forecasting & Inventory Optimization System",
+  "description": "An end-to-end industry-oriented retail analytics system featuring demand forecasting, inventory optimization (Safety Stock, ROP, EOQ), and a professional business insights dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
